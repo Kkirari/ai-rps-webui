@@ -9,11 +9,10 @@ type ApiResp = { status?: string; updated_at?: number; hands?: ApiHands[] };
 const API_URL = process.env.NEXT_PUBLIC_RPS_API ?? "http://127.0.0.1:5000/rps";
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-// ====== ★ เสียง: ตั้งค่า path ที่นี่ ======
+// ====== ★ เสียง: ตั้งค่า path ที่นี่ =======
 const VOICE_COMBO_BASE = "/audio/combos";
 const VOICE_EXT = ".wav";
 
-// หมายเหตุ: ตั้งให้สอดคล้องชื่อเพื่ออ่านง่าย — WIN = คุณชนะเกม, LOSE = AI ชนะเกม
 const VOICE_GAME_LOSE: string[] = [
   "/audio/win/win1.wav",
   "/audio/win/win2.wav",
